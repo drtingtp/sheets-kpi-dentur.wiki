@@ -1,1 +1,1 @@
-Welcome to the sheets-kpi-dentur wiki!
+This is the wiki for sheets-kpi-dentur development.
